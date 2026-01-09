@@ -1,0 +1,15 @@
+# dependencies
+node_modules
+
+# env
+.env
+
+# next.js
+.next
+out
+
+# logs
+npm-debug.log*
+
+# OS
+.DS_Store
